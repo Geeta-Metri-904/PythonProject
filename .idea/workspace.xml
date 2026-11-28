@@ -4,14 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d57b0ee9-e115-463c-9a41-005e1062b089" name="Changes" comment="python_file_handling_exercises">
-      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_33_Practice_Ex_01.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_34.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_35.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_36.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_37.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_38.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_39.py" afterDir="false" />
+    <list default="true" id="d57b0ee9-e115-463c-9a41-005e1062b089" name="Changes" comment="python_exercises">
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_40_List_Add.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_41_range.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_42_Factorial.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_43_Pattern.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_44_range_example.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -75,6 +73,11 @@
     "Python.Lab_37.executor": "Run",
     "Python.Lab_38.executor": "Run",
     "Python.Lab_39.executor": "Run",
+    "Python.Lab_40_List_Add.executor": "Run",
+    "Python.Lab_41_range.executor": "Run",
+    "Python.Lab_42_Factorial.executor": "Run",
+    "Python.Lab_43_Pattern.executor": "Run",
+    "Python.Lab_44_range_example.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -88,8 +91,8 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager">
-    <configuration name="Lab_001_file_reader" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python.Lab_44_range_example">
+    <configuration name="Lab_40_List_Add" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -98,11 +101,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_File_Handling" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_File_Handling/Lab_001_file_reader.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_40_List_Add.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -111,7 +114,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Lab_002_file_read" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="Lab_41_range" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -120,11 +123,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_File_Handling" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_File_Handling/Lab_002_file_read.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_41_range.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -133,7 +136,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Lab_004_file_line_by_line_using_readline" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="Lab_42_Factorial" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -142,11 +145,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_File_Handling" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_File_Handling/Lab_004_file_line_by_line_using_readline.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_42_Factorial.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -155,7 +158,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Lab_005_readlines_all_file_content_Read" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="Lab_43_Pattern" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -164,11 +167,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_File_Handling" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_File_Handling/Lab_005_readlines_all_file_content_Read.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_43_Pattern.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -177,7 +180,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Lab_006_write_into_file" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="Lab_44_range_example" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -186,11 +189,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_File_Handling" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_File_Handling/Lab_006_write_into_file.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_44_range_example.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -201,11 +204,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.Lab_006_write_into_file" />
-        <item itemvalue="Python.Lab_005_readlines_all_file_content_Read" />
-        <item itemvalue="Python.Lab_002_file_read" />
-        <item itemvalue="Python.Lab_004_file_line_by_line_using_readline" />
-        <item itemvalue="Python.Lab_001_file_reader" />
+        <item itemvalue="Python.Lab_44_range_example" />
+        <item itemvalue="Python.Lab_43_Pattern" />
+        <item itemvalue="Python.Lab_42_Factorial" />
+        <item itemvalue="Python.Lab_41_range" />
+        <item itemvalue="Python.Lab_40_List_Add" />
       </list>
     </recent_temporary>
   </component>
@@ -241,7 +244,15 @@
       <option name="project" value="LOCAL" />
       <updated>1793437243966</updated>
     </task>
-    <option name="localTasksCounter" value="3" />
+    <task id="LOCAL-00003" summary="python_exercises">
+      <option name="closed" value="true" />
+      <created>1793902788537</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1793902788537</updated>
+    </task>
+    <option name="localTasksCounter" value="4" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -250,6 +261,7 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Python_coding_exercises and args_kargs" />
     <MESSAGE value="python_file_handling_exercises" />
-    <option name="LAST_COMMIT_MESSAGE" value="python_file_handling_exercises" />
+    <MESSAGE value="python_exercises" />
+    <option name="LAST_COMMIT_MESSAGE" value="python_exercises" />
   </component>
 </project>
