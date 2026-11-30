@@ -5,11 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d57b0ee9-e115-463c-9a41-005e1062b089" name="Changes" comment="python_exercises">
-      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_45_String_Slicing.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_46_Pattern1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_47_Pattern2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_48_Pattern3.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_49_Pattern4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_50_strings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_Programs/Area_of_Triangle.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_Programs/Calendar_Month.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_Programs/Check_Leap_Year.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_Programs/Number_is_Even_or_Odd.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_Programs/Random_Number.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_Programs/Swap_Two_Numbers.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_Programs/Swap_Two_Numbers_Without_Temp_variable.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -53,6 +56,8 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.Area_of_Triangle.executor": "Run",
+    "Python.Calendar_Month.executor": "Run",
     "Python.Lab001_Remove_Duplicates_From_List.executor": "Run",
     "Python.Lab001_args_krags.executor": "Run",
     "Python.Lab002_Reverse_String.executor": "Run",
@@ -84,6 +89,11 @@
     "Python.Lab_47_Pattern2.executor": "Run",
     "Python.Lab_48_Pattern3.executor": "Run",
     "Python.Lab_49_Pattern4.executor": "Run",
+    "Python.Lab_50_strings.executor": "Run",
+    "Python.Number_is_Even_or_Odd.executor": "Run",
+    "Python.Random_Number.executor": "Run",
+    "Python.Swap_Two_Numbers.executor": "Run",
+    "Python.Swap_Two_Numbers_Without_Temp_variable.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -97,8 +107,8 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="Python.Lab_49_Pattern4">
-    <configuration name="Lab_46_Pattern1 (1)" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python.Check_Leap_Year">
+    <configuration name="Calendar_Month" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -107,11 +117,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_Programs" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_46_Pattern1.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_Programs/Calendar_Month.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -120,7 +130,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Lab_46_Pattern1" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="Check_Leap_Year" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -129,11 +139,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_Programs" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="C:\Users\Geeta\PycharmProjects\PythonProject\Python-Exercises\Python_All_Examples\Lab_46_Pattern1.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_Programs/Check_Leap_Year.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -142,7 +152,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Lab_47_Pattern2" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="Number_is_Even_or_Odd" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -151,11 +161,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_Programs" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_47_Pattern2.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_Programs/Number_is_Even_or_Odd.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -164,7 +174,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Lab_48_Pattern3" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="Random_Number" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -173,11 +183,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_Programs" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_48_Pattern3.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_Programs/Random_Number.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -186,7 +196,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Lab_49_Pattern4" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="Swap_Two_Numbers_Without_Temp_variable" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -195,11 +205,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_Programs" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_49_Pattern4.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_Programs/Swap_Two_Numbers_Without_Temp_variable.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -210,11 +220,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.Lab_49_Pattern4" />
-        <item itemvalue="Python.Lab_48_Pattern3" />
-        <item itemvalue="Python.Lab_47_Pattern2" />
-        <item itemvalue="Python.Lab_46_Pattern1 (1)" />
-        <item itemvalue="Python.Lab_46_Pattern1" />
+        <item itemvalue="Python.Check_Leap_Year" />
+        <item itemvalue="Python.Number_is_Even_or_Odd" />
+        <item itemvalue="Python.Swap_Two_Numbers_Without_Temp_variable" />
+        <item itemvalue="Python.Calendar_Month" />
+        <item itemvalue="Python.Random_Number" />
       </list>
     </recent_temporary>
   </component>
@@ -266,7 +276,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795865662037</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="python_exercises">
+      <option name="closed" value="true" />
+      <created>1795956280406</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1795956280406</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
