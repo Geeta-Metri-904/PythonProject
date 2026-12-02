@@ -19,6 +19,7 @@ print("Biggest element is " + str(current_max))
 
 # Removing duplicate elements from the list
 movie_lst = ["Endgame","spider","Endgame","Endgame","Inception","spider"]
+print(movie_lst[1:4])
 original_lst = []
 
 for movie in movie_lst:

@@ -4,10 +4,17 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d57b0ee9-e115-463c-9a41-005e1062b089" name="Changes" comment="python_exercises">
-      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_Programs/Integers_list_and_target.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_Programs/Palindrome.py" afterDir="false" />
+    <list default="true" id="d57b0ee9-e115-463c-9a41-005e1062b089" name="Changes" comment="Python_Exercises">
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Highest_Number_In_List.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/even_number_count_total.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/lab_ex_123.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/list_update.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/numbers_repeat_list.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/output_lab_ex.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/palindrome.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_40_List_Add.py" beforeDir="false" afterPath="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/Lab_40_List_Add.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Python-Exercises/Python_Programs/Check_Leap_Year.py" beforeDir="false" afterPath="$PROJECT_DIR$/Python-Exercises/Python_Programs/Check_Leap_Year.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -53,6 +60,7 @@
     "Python.Area_of_Triangle.executor": "Run",
     "Python.Calendar_Month.executor": "Run",
     "Python.Check_Leap_Year.executor": "Run",
+    "Python.Highest_Number_In_List.executor": "Run",
     "Python.Lab001_Remove_Duplicates_From_List.executor": "Run",
     "Python.Lab001_args_krags.executor": "Run",
     "Python.Lab002_Reverse_String.executor": "Run",
@@ -90,7 +98,12 @@
     "Python.Random_Number.executor": "Run",
     "Python.Swap_Two_Numbers.executor": "Run",
     "Python.Swap_Two_Numbers_Without_Temp_variable.executor": "Run",
+    "Python.even_number_count_total.executor": "Run",
     "Python.integers_list_and_target.executor": "Run",
+    "Python.lab_ex_123.executor": "Run",
+    "Python.list_update.executor": "Run",
+    "Python.output_lab_ex.executor": "Run",
+    "Python.palindrome.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -104,8 +117,8 @@
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
-  <component name="RunManager" selected="Python.Palindrome">
-    <configuration name="Check_Leap_Year" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python.numbers_repeat_list">
+    <configuration name="lab_ex_123" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -114,11 +127,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_Programs" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_Programs/Check_Leap_Year.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/lab_ex_123.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -127,7 +140,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Integers_list_and_target" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="list_update" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -136,11 +149,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_Programs" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="C:\Users\Geeta\PycharmProjects\PythonProject\Python-Exercises\Python_Programs\Integers_list_and_target.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/list_update.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -149,7 +162,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Number_is_Even_or_Odd" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="numbers_repeat_list" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -158,11 +171,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_Programs" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_Programs/Number_is_Even_or_Odd.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/numbers_repeat_list.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -171,7 +184,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Palindrome" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="output_lab_ex" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -180,11 +193,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_Programs" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_Programs/Palindrome.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/output_lab_ex.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -193,7 +206,7 @@
       <option name="INPUT_FILE" value="" />
       <method v="2" />
     </configuration>
-    <configuration name="Swap_Two_Numbers_Without_Temp_variable" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+    <configuration name="palindrome" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
       <module name="PythonProject" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -202,11 +215,11 @@
         <env name="PYTHONUNBUFFERED" value="1" />
       </envs>
       <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_Programs" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples" />
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_Programs/Swap_Two_Numbers_Without_Temp_variable.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Python-Exercises/Python_All_Examples/palindrome.py" />
       <option name="PARAMETERS" value="" />
       <option name="SHOW_COMMAND_LINE" value="false" />
       <option name="EMULATE_TERMINAL" value="false" />
@@ -217,11 +230,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Python.Palindrome" />
-        <item itemvalue="Python.Integers_list_and_target" />
-        <item itemvalue="Python.Check_Leap_Year" />
-        <item itemvalue="Python.Number_is_Even_or_Odd" />
-        <item itemvalue="Python.Swap_Two_Numbers_Without_Temp_variable" />
+        <item itemvalue="Python.numbers_repeat_list" />
+        <item itemvalue="Python.palindrome" />
+        <item itemvalue="Python.list_update" />
+        <item itemvalue="Python.lab_ex_123" />
+        <item itemvalue="Python.output_lab_ex" />
       </list>
     </recent_temporary>
   </component>
@@ -289,7 +302,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796026496703</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="Python_Exercises">
+      <option name="closed" value="true" />
+      <created>1796048986001</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796048986001</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -299,6 +320,7 @@
     <MESSAGE value="Python_coding_exercises and args_kargs" />
     <MESSAGE value="python_file_handling_exercises" />
     <MESSAGE value="python_exercises" />
-    <option name="LAST_COMMIT_MESSAGE" value="python_exercises" />
+    <MESSAGE value="Python_Exercises" />
+    <option name="LAST_COMMIT_MESSAGE" value="Python_Exercises" />
   </component>
 </project>
